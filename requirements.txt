@@ -1,0 +1,15 @@
+customtkinter==5.2.0
+opencv-python==4.8.1.26
+mss==9.0.1
+sounddevice==0.4.6
+numpy==1.24.3
+Pillow==10.1.0
+screeninfo==0.8.1
+psutil==5.9.5
+GitPython==3.1.37
+pytest==7.4.2
+imageio-ffmpeg==0.4.9
+PyAV==12.0.0
+adb-shell==0.4.1
+scrcpy-client==0.0.3
+pywin32==306; sys_platform == 'win32'
